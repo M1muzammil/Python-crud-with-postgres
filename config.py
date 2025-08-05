@@ -3,9 +3,9 @@ import psycopg2
 # Database configuration
 DB_HOST = "localhost"
 DB_NAME = "new"
-DB_USER = "postgres"
-DB_PASSWORD = "admin123"
-DB_PORT = "5432"  
+DB_USER = ""
+DB_PASSWORD = ""
+DB_PORT = ""  
 
 def get_connection():
     try:
